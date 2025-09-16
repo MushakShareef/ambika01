@@ -1,0 +1,382 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ampika Fashion Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="profile-section">
+                    <div class="profile-image">
+                        <img src="/ambika.jpg" alt="Ampika Profile" id="profileImg">
+                    </div>
+                    <div class="profile-info">
+                        <h1 class="designer-name">Ampika A/P Muniandy</h1>
+                        <p class="registration">Reg: 201903280101(003029191-X)</p>
+                        <p class="tagline">Fashion Designer & Tailor</p>
+                    </div>
+                </div>
+                
+                <nav class="main-nav">
+                    <button class="nav-btn active" data-page="home">Home</button>
+                    <button class="nav-btn" data-page="login">Login</button>
+                    <button class="nav-btn" data-page="design">Design</button>
+                    <button class="nav-btn" data-page="tailoring">Tailoring</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="container">
+                <div class="hero-section">
+                    <div class="hero-content">
+                        <h2 class="hero-title">Crafting Elegance, Designing Dreams</h2>
+                        <p class="hero-description">
+                            Welcome to my world of fashion and tailoring excellence. Where creativity meets craftsmanship, 
+                            and every stitch tells a story of passion and precision.
+                        </p>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <h3>500+</h3>
+                                <p>Happy Clients</p>
+                            </div>
+                            <div class="stat">
+                                <h3>1000+</h3>
+                                <p>Designs Created</p>
+                            </div>
+                            <div class="stat">
+                                <h3>5+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services-section">
+                    <h2>Our Services</h2>
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-icon">✨</div>
+                            <h3>Custom Design</h3>
+                            <p>Unique designs tailored to your style and personality</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">✂️</div>
+                            <h3>Professional Tailoring</h3>
+                            <p>Expert alterations and bespoke clothing creation</p>
+                        </div>
+                        <div class="service-card">
+                            <div class="service-icon">👗</div>
+                            <h3>Fashion Consultation</h3>
+                            <p>Style guidance and wardrobe transformation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Page -->
+        <section id="login" class="page">
+            <div class="container">
+                <div class="login-section">
+                    <div class="login-card">
+                        <h2>Welcome Back</h2>
+                        <p>Sign in to access your fashion dashboard</p>
+                        
+                        <form class="login-form">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" name="password" required>
+                            </div>
+                            
+                            <div class="form-options">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="remember">
+                                    Remember me
+                                </label>
+                                <a href="#" class="forgot-password">Forgot Password?</a>
+                            </div>
+                            
+                            <button type="submit" class="login-btn">Sign In</button>
+                        </form>
+                        
+                        <div class="signup-link">
+                            <p>Don't have an account? <a href="#">Sign up here</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Page -->
+        <section id="design" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Design Collection</h2>
+                    <p>Explore our stunning fashion designs</p>
+                </div>
+                
+                <div class="filter-bar">
+                    <button class="filter-btn active">All</button>
+                    <button class="filter-btn">Formal</button>
+                    <button class="filter-btn">Casual</button>
+                    <button class="filter-btn">Traditional</button>
+                    <button class="filter-btn">Bridal</button>
+                </div>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Design 1">
+                            <div class="product-overlay">
+                                <button class="btn-view">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Elegant Evening Dress</h3>
+                            <p>Custom Design</p>
+                            <span class="price">RM 450</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Design 2">
+                            <div class="product-overlay">
+                                <button class="btn-view">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Professional Blazer</h3>
+                            <p>Business Collection</p>
+                            <span class="price">RM 320</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Design 3">
+                            <div class="product-overlay">
+                                <button class="btn-view">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Summer Casual Dress</h3>
+                            <p>Everyday Wear</p>
+                            <span class="price">RM 180</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1566479179817-c0b2d5f7b72a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Design 4">
+                            <div class="product-overlay">
+                                <button class="btn-view">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Traditional Kebaya</h3>
+                            <p>Cultural Collection</p>
+                            <span class="price">RM 280</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Design 5">
+                            <div class="product-overlay">
+                                <button class="btn-view">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Bridal Gown</h3>
+                            <p>Wedding Collection</p>
+                            <span class="price">RM 1200</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Design 6">
+                            <div class="product-overlay">
+                                <button class="btn-view">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Cocktail Dress</h3>
+                            <p>Party Collection</p>
+                            <span class="price">RM 380</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tailoring Page -->
+        <section id="tailoring" class="page">
+            <div class="container">
+                <div class="page-header">
+                    <h2>Tailoring Services</h2>
+                    <p>Professional alteration and custom tailoring</p>
+                </div>
+                
+                <div class="filter-bar">
+                    <button class="filter-btn active">All Services</button>
+                    <button class="filter-btn">Alterations</button>
+                    <button class="filter-btn">Custom Fit</button>
+                    <button class="filter-btn">Repairs</button>
+                    <button class="filter-btn">Restyling</button>
+                </div>
+                
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Service 1">
+                            <div class="product-overlay">
+                                <button class="btn-view">Book Service</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Dress Hemming</h3>
+                            <p>Professional hemming service</p>
+                            <span class="price">RM 25</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1594633313593-bab3825d0caf?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Service 2">
+                            <div class="product-overlay">
+                                <button class="btn-view">Book Service</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Suit Alterations</h3>
+                            <p>Complete suit fitting</p>
+                            <span class="price">RM 80</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1521554884433-d87133d7b8c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Service 3">
+                            <div class="product-overlay">
+                                <button class="btn-view">Book Service</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Zipper Replacement</h3>
+                            <p>Quick zipper fix service</p>
+                            <span class="price">RM 15</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Service 4">
+                            <div class="product-overlay">
+                                <button class="btn-view">Book Service</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Custom Fitting</h3>
+                            <p>Personalized measurements</p>
+                            <span class="price">RM 120</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1617791160588-241658c0f566?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Service 5">
+                            <div class="product-overlay">
+                                <button class="btn-view">Book Service</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Garment Restyling</h3>
+                            <p>Transform old clothes</p>
+                            <span class="price">RM 95</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Service 6">
+                            <div class="product-overlay">
+                                <button class="btn-view">Book Service</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Button Replacement</h3>
+                            <p>Quality button service</p>
+                            <span class="price">RM 8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <div class="contact-info">
+                        <p><strong>Address:</strong></p>
+                        <p>No 269 Jalan Bestari Jeya Simpang<br>
+                           Taman Pancharan, 45600 Bestari Jeya<br>
+                           Selangor, Malaysia</p>
+                        
+                        <p><strong>Email:</strong></p>
+                        <p><a href="mailto:ambikaraani13@gmail.com">ambikaraani13@gmail.com</a></p>
+                        
+                        <p><strong>Phone:</strong></p>
+                        <p><a href="tel:+60139283354">+60 139283354</a></p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Business Hours</h3>
+                    <div class="hours">
+                        <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                        <p>Saturday: 9:00 AM - 4:00 PM</p>
+                        <p>Sunday: By Appointment</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Ampika Fashion Designer</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
